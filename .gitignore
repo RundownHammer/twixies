@@ -1,0 +1,46 @@
+# Local user asset bundles and test scratch files
+Downloaded_Assets/
+archive/
+reports/
+Tools/
+*.unity3d
+*.bundle
+*.assets
+*.resource
+*.resS
+*.png
+!assets/logo.png
+!public/Glossy Twixie Cube Mascot Logo.png
+!public/kofi-button.png
+*.webp
+*.jpg
+*.jpeg
+*.mp3
+*.wav
+*.ogg
+
+# AI / Editor / Local tooling
+.claude/
+.claude/**
+.cursor/
+.vscode/
+.idea/
+*.swp
+*.swo
+.env
+.env.*
+!.env.example
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node / OS
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
+desktop.ini
